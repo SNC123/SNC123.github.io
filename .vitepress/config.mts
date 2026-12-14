@@ -23,6 +23,13 @@ const postsSidebar: DefaultTheme.SidebarItem[] = [
     ]
   },
   {
+    text: '大模型技术(LLM)',
+    collapsed: false,
+    items: [
+      { text: 'AI生图基础知识', link: '/posts/llm/notes/AI生图基础知识' }
+    ]
+  },
+  {
     text: '博物(Nature)',
     collapsed: false,
     items: [
@@ -65,6 +72,15 @@ export default defineConfig({
   },
   vite: {
     plugins: [autoPostsIndexPlugin()]
+  },
+  // MathJax 输出的 <mjx-container> 属于自定义元素，需告知 Vue 编译器，
+  // 否则会被当作未注册组件渲染成空注释（公式不显示）
+  vue: {
+    template: {
+      compilerOptions: {
+        isCustomElement: (tag: string) => tag.startsWith('mjx-')
+      }
+    }
   },
   themeConfig: {
     nav: [

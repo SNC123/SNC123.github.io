@@ -11,6 +11,10 @@
 
 - [ShardCounter 性能优化](./computer_system/notes/ShardCounter性能优化)
 
+## 大模型技术(LLM)
+
+- [AI生图基础知识](./llm/notes/AI生图基础知识)
+
 ## 博物(Nature)
 
 - [花卉分类基本方法](./nature/花卉分类基本方法.md)
