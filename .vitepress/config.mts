@@ -26,7 +26,7 @@ const postsSidebar: DefaultTheme.SidebarItem[] = [
     text: '大模型技术(LLM)',
     collapsed: false,
     items: [
-      { text: 'AI生图基础知识', link: '/posts/llm/notes/AI生图基础知识' }
+      { text: 'AI生图', link: '/posts/llm/notes/AI生图' }
     ]
   },
   {

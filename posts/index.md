@@ -13,7 +13,7 @@
 
 ## 大模型技术(LLM)
 
-- [AI生图基础知识](./llm/notes/AI生图基础知识)
+- [AI生图](./llm/notes/AI生图)
 
 ## 博物(Nature)
 
